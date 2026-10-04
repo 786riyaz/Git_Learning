@@ -3,5 +3,6 @@ git remote -v
 ssh -T git@github.com
 
 git remote set-url origin https://github.com/USERNAME/REPOSITORY.git
+git remote set-url origin https://github.com/786riyaz/Git_Learning.git
 
-git remote set-url origin https://github.com/786riyaz/Relational_Database_Learning.git
+git remote set-url origin https://github.com/786riyaz/Git_Learning.git
