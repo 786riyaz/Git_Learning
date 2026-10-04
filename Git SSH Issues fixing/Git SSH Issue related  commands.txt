@@ -1,0 +1,17 @@
+Microsoft Windows [Version 10.0.26200.9457]
+(c) Microsoft Corporation. All rights reserved.
+
+E:\Git\MongoDB_Learning>git remote -v
+origin  git@github.com:786riyaz/MongoDB_Learning.git (fetch)
+origin  git@github.com:786riyaz/MongoDB_Learning.git (push)
+
+E:\Git\MongoDB_Learning>ssh -T git@github.com
+git@github.com: Permission denied (publickey).
+
+E:\Git\MongoDB_Learning>git remote set-url origin https://github.com/786riyaz/MongoDB_Learning.git
+
+E:\Git\MongoDB_Learning>git remote -v
+origin  https://github.com/786riyaz/MongoDB_Learning.git (fetch)
+origin  https://github.com/786riyaz/MongoDB_Learning.git (push)
+
+E:\Git\MongoDB_Learning>
